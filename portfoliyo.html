@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio - Sithum Ameesha</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import for a professional look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* GitHub Dark Background */
+        }
+        .section-separator {
+            width: 80px;
+            height: 4px;
+            margin-top: 0.5rem;
+            margin-bottom: 2rem;
+        }
+        .card-bg {
+            background-color: #161b22; /* Slightly lighter dark for cards */
+        }
+    </style>
+</head>
+<body class="text-gray-100 antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-[#0d1117]/95 backdrop-blur-sm shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-teal-400 hover:text-teal-300 transition duration-300">
+                SA
+            </a>
+            <nav class="space-x-6 hidden md:block">
+                <a href="#about" class="text-gray-300 hover:text-teal-400 transition duration-300">About</a>
+                <a href="#skills" class="text-gray-300 hover:text-teal-400 transition duration-300">Skills</a>
+                <a href="#projects" class="text-gray-300 hover:text-teal-400 transition duration-300">Projects</a>
+                <a href="#contact" class="text-gray-300 hover:text-teal-400 transition duration-300">Contact</a>
+            </nav>
+            <a href="#contact" class="hidden md:inline-block bg-teal-600 hover:bg-teal-700 text-white font-semibold py-2 px-4 rounded-lg shadow-md transition duration-300">
+                Hire Me
+            </a>
+            <!-- Mobile Menu Placeholder (Hidden for simplicity, but responsive design best practice) -->
+            <button class="md:hidden text-gray-300 hover:text-teal-400 transition duration-300">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="py-24 md:py-36 text-center">
+            <div class="max-w-4xl mx-auto px-4">
+                <p class="text-xl text-teal-400 font-medium mb-3">Hello, I'm Sithum Ameesha</p>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight text-white mb-6">
+                    Freelance <span class="text-teal-400">Software Engineer</span> & Solution Architect.
+                </h1>
+                <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-10">
+                    I deliver scalable, high-performance web and mobile solutions specializing in modern frameworks and clean, responsive design. Let's build something exceptional.
+                </p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#projects" class="bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-8 rounded-lg shadow-xl transition transform hover:scale-[1.03] duration-300">
+                        View Portfolio
+                    </a>
+                    <a href="#contact" class="bg-gray-700 hover:bg-gray-600 text-gray-200 font-bold py-3 px-8 rounded-lg shadow-xl transition transform hover:scale-[1.03] duration-300">
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-16 md:py-24 border-t border-gray-700">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-white mb-2">About Me</h2>
+                <div class="section-separator bg-teal-600 rounded-full"></div>
+                <div class="grid md:grid-cols-3 gap-10 items-start">
+                    <div class="md:col-span-2 text-lg text-gray-400 space-y-4">
+                        <p>
+                            I am a dedicated **Software Engineer with 3+ years of work experience**, having successfully collaborated with multiple companies. I focus on translating complex business requirements into elegant, fast, and scalable web and mobile applications.
+                        </p>
+                        <p>
+                            My approach combines technical excellence with a keen eye for user experience. I thrive on collaboration and am committed to transparency throughout the development lifecycle, ensuring every project is delivered on time and exceeds client expectations.
+                        </p>
+                        <ul class="list-disc list-inside mt-4 text-gray-300">
+                            <li>Expertise in both Java backend services and modern Frontend frameworks (React/Flutter).</li>
+                            <li>Proven track record of success in remote/freelance environments.</li>
+                            <li>Strong communication skills tailored for stakeholder alignment.</li>
+                        </ul>
+                    </div>
+                    <div class="md:col-span-1 flex justify-center md:justify-end">
+                        <div class="w-48 h-48 card-bg rounded-full shadow-2xl flex items-center justify-center text-teal-400 text-6xl font-extrabold border-4 border-teal-600">
+                            SA
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-16 md:py-24 border-t border-gray-700">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-white mb-2">Technical Skills</h2>
+                <div class="section-separator bg-teal-600 rounded-full"></div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6 mt-8">
+                    <!-- Skill Card 1: Backend & Core -->
+                    <div class="card-bg p-6 rounded-xl shadow-lg hover:shadow-teal-500/30 transition duration-300 transform hover:-translate-y-1">
+                        <h3 class="text-xl font-semibold text-teal-400 mb-2">Backend & Core</h3>
+                        <ul class="text-gray-300 text-sm space-y-1">
+                            <li>**Java**</li>
+                            <li>**Spring Boot** (Microservices & REST APIs)</li>
+                            <li>**Kotlin**</li>
+                            <li>Database Architecture & Design</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 2: Frontend Frameworks -->
+                    <div class="card-bg p-6 rounded-xl shadow-lg hover:shadow-teal-500/30 transition duration-300 transform hover:-translate-y-1">
+                        <h3 class="text-xl font-semibold text-teal-400 mb-2">Frontend & Mobile</h3>
+                        <ul class="text-gray-300 text-sm space-y-1">
+                            <li>**React** (Web Applications)</li>
+                            <li>**Flutter** (Cross-platform Mobile)</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>Mobile App Development (Android/iOS)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 3: Web Fundamentals & Style -->
+                    <div class="card-bg p-6 rounded-xl shadow-lg hover:shadow-teal-500/30 transition duration-300 transform hover:-translate-y-1">
+                        <h3 class="text-xl font-semibold text-teal-400 mb-2">Web Fundamentals</h3>
+                        <ul class="text-gray-300 text-sm space-y-1">
+                            <li>HTML5, CSS3</li>
+                            <li>Tailwind CSS, Responsive Design</li>
+                            <li>JavaScript (Vanilla)</li>
+                            <li>SCSS / PostCSS</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Card 4: Tools & Design -->
+                    <div class="card-bg p-6 rounded-xl shadow-lg hover:shadow-teal-500/30 transition duration-300 transform hover:-translate-y-1">
+                        <h3 class="text-xl font-semibold text-teal-400 mb-2">Design & Workflow</h3>
+                        <ul class="text-gray-300 text-sm space-y-1">
+                            <li>**Figma** (Prototyping & Design Handoff)</li>
+                            <li>**Git / GitHub** (Version Control)</li>
+                            <li>Agile/Scrum Methodologies</li>
+                            <li>Deployment Strategies (AWS/Firebase)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16 md:py-24 border-t border-gray-700">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-white mb-2">Featured Projects</h2>
+                <p class="text-gray-400 text-lg mb-8">Showcasing capability, quality, and performance.</p>
+                <div class="section-separator bg-teal-600 rounded-full"></div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+
+                    <!-- Project Card 1: Cynchronix -->
+                    <div class="card-bg rounded-xl overflow-hidden shadow-2xl hover:shadow-teal-500/50 transition duration-500">
+                        <img src="https://placehold.co/600x400/161b22/8e8e8e?text=Cynchronix+Platform" alt="Cynchronix Project Mockup" class="w-full h-48 object-cover border-b border-gray-700">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-teal-400 mb-2">Cynchronix (Live Web Platform)</h3>
+                            <p class="text-gray-400 mb-4 text-sm">A highly available, production-level web platform focused on modern architecture, high performance, and user scalability. (Live at Cynchronix.com)</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">React</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Spring Boot</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Java/Kotlin</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">API Design</span>
+                            </div>
+                            <a href="https://cynchronix.com/" class="text-teal-400 hover:text-teal-300 font-semibold flex items-center group">
+                                View Case Study
+                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 2: Nelco.lk -->
+                    <div class="card-bg rounded-xl overflow-hidden shadow-2xl hover:shadow-teal-500/50 transition duration-500">
+                        <img src="https://placehold.co/600x400/161b22/8e8e8e?text=Nelco.lk+Website+Design" alt="Nelco.lk Website Mockup" class="w-full h-48 object-cover border-b border-gray-700">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-teal-400 mb-2">Nelco.lk Website Design & Build</h3>
+                            <p class="text-gray-400 mb-4 text-sm">Full design and development focusing on a professional, responsive user experience to meet corporate standards. (See live site: nelco.lk)</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">HTML/CSS</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">JavaScript</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Tailwind CSS</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Figma Design</span>
+                            </div>
+                            <a href="https://nelco.lk/" class="text-teal-400 hover:text-teal-300 font-semibold flex items-center group">
+                                View Live Demo
+                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project Card 3: MUVE Mobile App -->
+                    <div class="card-bg rounded-xl overflow-hidden shadow-2xl hover:shadow-teal-500/50 transition duration-500">
+                        <img src="https://placehold.co/600x400/161b22/8e8e8e?text=MUVE+Mobile+App" alt="MUVE Mobile App Mockup" class="w-full h-48 object-cover border-b border-gray-700">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-teal-400 mb-2">MUVE - Cross-Platform Mobile App</h3>
+                            <p class="text-gray-400 mb-4 text-sm">Developed a robust, cross-platform mobile application, delivering a seamless experience for both iOS and Android users with a modern UI/UX.</p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Flutter</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Kotlin</span>
+                                <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Mobile UX</span>
+                            </div>
+                            <a href="#" class="text-teal-400 hover:text-teal-300 font-semibold flex items-center group">
+                                Check Repository
+                                <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 md:py-24 border-t border-gray-700">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-white mb-2">Let's Connect</h2>
+                <div class="section-separator bg-teal-600 rounded-full"></div>
+                <p class="text-gray-400 text-lg mb-10 max-w-2xl">
+                    Ready to discuss your next project? Fill out the form or reach out directly.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-10">
+                    <!-- Contact Form (Non-functional, for structure) -->
+                    <div class="card-bg p-8 rounded-xl shadow-2xl">
+                        <form action="#" method="POST" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Name</label>
+                                <input type="text" id="name" name="name" required class="w-full p-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-teal-500 focus:ring-teal-500 text-white placeholder-gray-500 transition duration-200">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email</label>
+                                <input type="email" id="email" name="email" required class="w-full p-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-teal-500 focus:ring-teal-500 text-white placeholder-gray-500 transition duration-200">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Project Details</label>
+                                <textarea id="message" name="message" rows="4" required class="w-full p-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-teal-500 focus:ring-teal-500 text-white placeholder-gray-500 transition duration-200"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 rounded-lg shadow-md transition duration-300">
+                                Send Message
+                            </button>
+                            <p class="text-xs text-gray-500 text-center mt-3">Note: This is a static portfolio and the form is not yet functional.</p>
+                        </form>
+                    </div>
+
+                    <!-- Direct Contact Info -->
+                    <div class="space-y-6 pt-4 md:pt-0">
+                        <div class="card-bg p-6 rounded-xl shadow-lg">
+                            <h3 class="text-2xl font-semibold text-white mb-3">Direct Reach</h3>
+                            <p class="text-gray-400 flex items-center mb-2">
+                                <svg class="w-5 h-5 mr-3 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                <span class="text-gray-300">sithumameesha76@gmail.com</span>
+                            </p>
+                            <p class="text-gray-400 flex items-center">
+                                <svg class="w-5 h-5 mr-3 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                                <span class="text-gray-300">0766420743</span>
+                            </p>
+                        </div>
+
+                      
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#161b22] py-8 mt-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500">
+            <p>&copy; 2025 Sithum Ameesha. All rights reserved. | Built with HTML & Tailwind CSS.</p>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript for Smooth Scrolling -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                // Only prevent default for internal section links
+                if (this.getAttribute('href').length > 1) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
